@@ -4,7 +4,7 @@
 
 Built with Python · IfcOpenShell · typed rule models · deterministic evaluation · LLM-assisted rule extraction gates
 
-[Example Evidence Report](examples/output/report.md) · [Evaluation Report](examples/output/eval_report.md) · [Self Check](SELF_CHECK.md)
+[Example Evidence Report](examples/output/report.md) · [Evaluation Report](examples/output/eval_report.md)
 
 Reg-to-Evidence produces a traceable evidence report for BIM compliance pre-screening: the system reads a regulatory source, maps it to structured IFC/BIM observations, runs deterministic checks, and routes weak or missing evidence to human review.
 
@@ -163,5 +163,4 @@ rules.yaml          normalized R1/R2 rules referencing the source manifest
 data/fixtures/      pinned IFC fixture
 examples/output/    committed report, evaluation report, extraction report, JSON outputs
 tests/              R1/R2 checks, unit handling, source-integrity tests, CLI smoke tests
-SELF_CHECK.md       covered / not covered / future work
 ```
